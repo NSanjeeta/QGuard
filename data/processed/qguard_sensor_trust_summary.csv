@@ -1,0 +1,6 @@
+sensor_id,records_analysed,healthy_cycles,monitor_cycles,degraded_cycles,untrusted_cycles,data_unavailable_cycles,software_isolated_cycles,abnormal_reading_cycles,confirmed_abnormal_cycles,latest_sensor_status,latest_isolation_status
+S1,200,194,0,3,2,1,3,0,0,HEALTHY,OFF
+S2,200,194,0,2,2,2,4,0,0,HEALTHY,OFF
+S3,200,116,19,27,27,11,38,63,38,UNTRUSTED,ON
+S4,200,187,0,7,2,4,6,0,0,HEALTHY,OFF
+S5,200,181,19,0,0,0,0,0,0,MONITOR,OFF

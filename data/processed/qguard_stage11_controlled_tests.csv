@@ -1,0 +1,23 @@
+data_origin,sensor_id,scenario,test_observation,constructed_communication_evidence,consecutive_valid_observations,state_machine_status,note
+SIMULATED_TEST_ONLY,S3,successful_recovery,1,fail,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,successful_recovery,2,pass,1,RECOVERING,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,successful_recovery,3,pass,2,RECOVERING,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,successful_recovery,4,pass,3,RECOVERING,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,successful_recovery,5,pass,4,RECOVERING,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,successful_recovery,6,pass,5,RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,persistent_communication_fault,1,fail,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,persistent_communication_fault,2,fail,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,persistent_communication_fault,3,fail,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,persistent_communication_fault,4,fail,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,persistent_communication_fault,5,fail,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,persistent_communication_fault,6,fail,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,recovery_interrupted_by_packet_loss,1,fail,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,recovery_interrupted_by_packet_loss,2,pass,1,RECOVERING,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,recovery_interrupted_by_packet_loss,3,pass,2,RECOVERING,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,recovery_interrupted_by_packet_loss,4,pass,3,RECOVERING,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,recovery_interrupted_by_packet_loss,5,fail,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,recovery_interrupted_by_packet_loss,6,pass,1,RECOVERING,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,recovery_interrupted_by_packet_loss,7,pass,2,RECOVERING,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,missing_communication_evidence,1,fail,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,missing_communication_evidence,2,pass,1,RECOVERING,State-machine test only; not measured sensor recovery.
+SIMULATED_TEST_ONLY,S3,missing_communication_evidence,3,missing,0,NOT_RECOVERED,State-machine test only; not measured sensor recovery.

@@ -1,0 +1,6 @@
+sensor_id,records_analysed,candidate_normal_records,anomaly_records,mean_anomaly_score,maximum_anomaly_score,anomaly_percent
+S1,200,195,0,0.0077197272,0.03725707,0.0
+S2,200,195,0,0.078081585,0.08494063,0.0
+S3,200,135,33,0.12902346,0.24004053,16.5
+S4,200,189,0,0.07255961,0.07807201,0.0
+S5,200,181,0,0.0006697418,0.015602461,0.0

@@ -1,0 +1,8 @@
+parameter,winner,evidence
+Mean coverage recovery,TIE,Classical=42.5562%; QAOA final hybrid=42.5562%.
+Mean final selected sensor count (lower is better),TIE,Classical=1.750; QAOA=1.750; QAOA count includes classical pruning.
+Measured runtime,CLASSICAL,Classical exact selection=0.000031s; QAOA simulator workflow=29.865619s. Timing scopes differ; QAOA includes optimizer and simulation.
+Match to exact classical coverage,TIE,QAOA matched exact classical coverage in 100.00% of five-sensor scenarios.
+Probabilistic sampling,QAOA (unique capability),QAOA produces bitstring sampling probabilities; deterministic exhaustive search has no directly equivalent probability metric.
+Synthetic scalability runtime,CLASSICAL,Classical total=0.009286s; QAOA total=601.031020s over tested sizes.
+Synthetic scalability solution quality,TIE,QAOA matched exact coverage in 100.00% of tested synthetic sizes.

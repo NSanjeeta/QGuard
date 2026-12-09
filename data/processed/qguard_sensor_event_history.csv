@@ -1,0 +1,19 @@
+sensor_id,cycle,event_type,reason,details
+S1,41,BACKEND_INTERRUPTION,Temporary backend interruption,
+S1,41,SOFTWARE_ISOLATION_STARTED,BACKEND_COMMUNICATION_INTERRUPTION,Sensor excluded from trusted surveillance decisions
+S1,42,BACKEND_RECONNECTED,Backend connection restored,
+S1,44,SOFTWARE_ISOLATION_RECOVERED,Three consecutive reliable cycles achieved,Isolation started at cycle 41
+S2,61,BACKEND_INTERRUPTION,Temporary backend interruption,
+S2,61,SOFTWARE_ISOLATION_STARTED,BACKEND_COMMUNICATION_INTERRUPTION,Sensor excluded from trusted surveillance decisions
+S2,63,BACKEND_RECONNECTED,Backend connection restored,
+S2,65,SOFTWARE_ISOLATION_RECOVERED,Three consecutive reliable cycles achieved,Isolation started at cycle 61
+S3,163,SOFTWARE_ISOLATION_STARTED,THREE_CONSECUTIVE_ABNORMAL_CYCLES,Sensor excluded from trusted surveillance decisions
+S3,181,BACKEND_SUSPECTED_ISOLATION,Backend isolation suspected,
+S3,185,BACKEND_DISCONNECTED,Confirmed backend isolation,
+S3,191,BACKEND_RECOVERY_STARTED,Backend recovery started,
+S3,192,BACKEND_RECONNECTED,Backend connection restored,
+S4,121,UART_INTERRUPTION_STARTED,UART has no valid data,
+S4,121,SOFTWARE_ISOLATION_STARTED,UART_INTERRUPTION,Sensor excluded from trusted surveillance decisions
+S4,124,UART_RECOVERY_STARTED,UART recovery started,
+S4,125,UART_RECONNECTED,UART connection restored,
+S4,127,SOFTWARE_ISOLATION_RECOVERED,Three consecutive reliable cycles achieved,Isolation started at cycle 121
